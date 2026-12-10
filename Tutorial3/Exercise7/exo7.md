@@ -1,5 +1,5 @@
 # Exercise 7
-##(Bouhadjar Tesnim G2)
+##(Bouhadjar Tesnim G2// Gerar Dounia G1)
 ## 1. Use Case: Automatic Attendance Saving 
 
 We propose adding an automatic attendance saving feature to the professor's session page.
