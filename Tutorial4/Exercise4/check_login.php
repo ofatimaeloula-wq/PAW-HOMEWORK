@@ -1,5 +1,5 @@
 <?php
-// ===== Part A (steps 1 to 3): implemented by [BOUHENOUCHE Ikram Grp2] =====
+// ===== Part A (steps 1 to 3): implemented by [BOUHENOUCHE IKRAM GROUPE 2] =====
 
 // 1. Connect to the attendance database
 $dbLocalhost = mysqli_connect("localhost", "root", "")
@@ -29,7 +29,7 @@ $intRecords = mysqli_num_rows($dbRecords);
 if ($intRecords == 1) {
     $arrRecords = mysqli_fetch_array($dbRecords);
 
-// ===== Part B (steps 4 to 6): implemented by [OURAGHI FATIMA EL OULA] =====
+// ===== Part B (steps 4 to 6): implemented by [OURAGHI FATIMA EL OULA GROUPE 4] =====
 
     // 4. Verify the password against the stored hash
     if (password_verify($strPassword, $arrRecords["password"])) {
