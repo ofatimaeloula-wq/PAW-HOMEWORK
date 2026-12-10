@@ -1,0 +1,33 @@
+<!-- Exercise 7 - AJAX use case: mark attendance without page reload -->
+<!-- Implemented by: Sebbah Malak, Ouraghi Oula - ISIL Group 4 -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mark Attendance</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="attendance.js"></script>
+</head>
+<body>
+    <h2>Session Attendance</h2>
+    <input type="hidden" id="sessionId" value="1" />
+
+    <table>
+        <tr>
+            <td>Ahmed Ali</td>
+            <td>
+                <button class="mark-btn" data-student="1" data-status="present">Present</button>
+                <button class="mark-btn" data-student="1" data-status="absent">Absent</button>
+            </td>
+            <td id="status-1"></td>
+        </tr>
+        <tr>
+            <td>Sara Benali</td>
+            <td>
+                <button class="mark-btn" data-student="2" data-status="present">Present</button>
+                <button class="mark-btn" data-student="2" data-status="absent">Absent</button>
+            </td>
+            <td id="status-2"></td>
+        </tr>
+    </table>
+</body>
+</html>
