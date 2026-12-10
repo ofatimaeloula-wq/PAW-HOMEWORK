@@ -4,17 +4,11 @@
 
 // 1. Start the PHP session
 session_start();
-
-// Check whether the user is authenticated
 if (!isset($_SESSION['user_id']) || !isset($_SESSION['role'])) {
-    // Not authenticated -> redirect to login.php
-    header("Location: login.php");
+  header("Location: login.php");
     exit();
 }
-
-// 3. Check whether the user's role is professor
 if ($_SESSION['role'] !== 'professor') {
-    // Authenticated but not a professor 
     header("Location: access_denied.php");
     exit();
 }
