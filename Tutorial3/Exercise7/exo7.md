@@ -1,5 +1,6 @@
 # Exercise 7
-## 1. Use Case: Automatic Attendance Saving
+##(Bouhadjar Tesnim G2)
+## 1. Use Case: Automatic Attendance Saving 
 
 We propose adding an automatic attendance saving feature to the professor's session page.
 
